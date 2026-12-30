@@ -10,5 +10,6 @@ This directory contains game development assets uploaded directly (≤ 100 MB ra
 python3 assets/reassemble.py --root assets --out ./game_assets
 ```
 
-## Synced Asset Packs (1)
+## Synced Asset Packs (2)
+- **22bcf62060359910d80ead7d059bfcd4** — 1 files (86.33 MB), 1 direct • [model_3d] • [`manifest.json`](22bcf62060359910d80ead7d059bfcd4/manifest.json)
 - **24952615f449c3f05908fc639ada4192** — 1 files (87.22 MB), 1 direct • [model_3d] • [`manifest.json`](24952615f449c3f05908fc639ada4192/manifest.json)
