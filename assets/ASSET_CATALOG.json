@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "updatedAtIso": "2026-12-30T01:24:28Z",
+  "reassembleScript": "assets/reassemble.py",
+  "packs": [
+    {
+      "packName": "24952615f449c3f05908fc639ada4192",
+      "manifestPath": "assets/24952615f449c3f05908fc639ada4192/manifest.json",
+      "readmePath": "assets/24952615f449c3f05908fc639ada4192/README_AI.md",
+      "sourceUrl": "local://24952615f449c3f05908fc639ada4192.glb",
+      "updatedAtIso": "2026-12-30T01:20:22Z",
+      "totalOriginalFiles": 1,
+      "totalOriginalBytes": 91460456,
+      "totalChunkFiles": 0,
+      "categories": [
+        "model_3d"
+      ],
+      "samplePaths": [
+        "24952615f449c3f05908fc639ada4192.glb"
+      ],
+      "encrypted": false,
+      "directFileCount": 1
+    }
+  ]
+}
