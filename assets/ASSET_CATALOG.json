@@ -1,8 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-12-30T04:30:41Z",
+  "updatedAtIso": "2026-12-30T04:32:09Z",
   "reassembleScript": "assets/reassemble.py",
   "packs": [
+    {
+      "packName": "cda13b7456893969e1f08bde71f4c6e0",
+      "manifestPath": "assets/cda13b7456893969e1f08bde71f4c6e0/manifest.json",
+      "readmePath": "assets/cda13b7456893969e1f08bde71f4c6e0/README_AI.md",
+      "sourceUrl": "local://cda13b7456893969e1f08bde71f4c6e0.glb",
+      "updatedAtIso": "2026-12-30T04:31:06Z",
+      "totalOriginalFiles": 1,
+      "totalOriginalBytes": 90608196,
+      "totalChunkFiles": 0,
+      "categories": [
+        "model_3d"
+      ],
+      "samplePaths": [
+        "cda13b7456893969e1f08bde71f4c6e0.glb"
+      ],
+      "encrypted": false,
+      "directFileCount": 1
+    },
     {
       "packName": "22bcf62060359910d80ead7d059bfcd4",
       "manifestPath": "assets/22bcf62060359910d80ead7d059bfcd4/manifest.json",

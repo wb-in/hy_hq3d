@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "packName": "cda13b7456893969e1f08bde71f4c6e0",
+  "sourceUrl": "local://cda13b7456893969e1f08bde71f4c6e0.glb",
+  "createdAtIso": "2026-12-30T04:31:06Z",
+  "chunkMaxBytes": 10485760,
+  "encoding": "raw-direct",
+  "packagingMode": "direct-raw",
+  "bundleChunkPaths": [],
+  "totalOriginalFiles": 1,
+  "totalOriginalBytes": 90608196,
+  "totalChunkFiles": 0,
+  "files": [
+    {
+      "originalPath": "cda13b7456893969e1f08bde71f4c6e0.glb",
+      "fileName": "cda13b7456893969e1f08bde71f4c6e0.glb",
+      "byteSize": 90608196,
+      "sha256": "46dedc262fc661e847bb73e04f80e38c076fb0c8a40b6db99104001e502651c0",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "bundleOffset": 0,
+      "storageMode": "direct",
+      "directRepoPath": "files/cda13b7456893969e1f08bde71f4c6e0.glb"
+    }
+  ],
+  "encrypted": false,
+  "encryptionAlgorithm": "",
+  "kdfSaltBase64": "",
+  "kdfIterations": 0,
+  "directFileCount": 1
+}
